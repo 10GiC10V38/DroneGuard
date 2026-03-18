@@ -1,0 +1,23 @@
+# SITL generated files
+*.tlog
+*.tlog.raw
+*.parm
+eeprom.bin
+terrain/
+
+# Research paper (not for public repo)
+*.pdf
+
+# IDE context
+CURSOR_CONTEXT.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
